@@ -21,7 +21,7 @@ Ce repository contient trois projets de machine learning appliqués à des cas d
 
 ---
 
-## 🎯 Projets
+## Projets
 
 ### 1. Conversion Rate Challenge (Supervisé - Classification)
 
